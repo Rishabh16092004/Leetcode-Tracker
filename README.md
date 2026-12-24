@@ -267,6 +267,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/Rishabh16092004/Leetcode-Tracker/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/Rishabh16092004/Leetcode-Tracker/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Rishabh16092004/Leetcode-Tracker/tree/master/0628-maximum-product-of-three-numbers) |
 | [0836-rectangle-overlap](https://github.com/Rishabh16092004/Leetcode-Tracker/tree/master/0836-rectangle-overlap) |
@@ -461,4 +462,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Rishabh16092004/Leetcode-Tracker/tree/master/0020-valid-parentheses) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Rishabh16092004/Leetcode-Tracker/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
